@@ -1,0 +1,488 @@
+/* ===== BASIC SETUP ===== */
+/* Remove the default spacing the browser adds */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, black, #0a1a40, black);
+  background-attachment: fixed;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Keeps everything in the middle of the screen */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 90%;
+}
+
+/* ===== THE GLASS EFFECT ===== */
+/* 1. background: white at 10% strength, so it is see-through
+   2. backdrop-filter: blur() blurs whatever is behind the box, like frosted glass
+   The blue gradient on the body is what you see blurred behind it */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #444;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+/* ===== NAVIGATION BAR ===== */
+header {
+  background: black;
+  border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #3b82f6;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+.nav li a {
+  padding: 8px 16px;
+  color: gray;
+}
+
+.nav li a:hover {
+  color: white;
+}
+
+.nav li a.active {
+  color: #3b82f6;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border: 1px solid #3b82f6;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-blue {
+  background: #3b82f6;
+}
+
+.btn-blue:hover {
+  background: #2563eb;
+}
+
+.btn-glass {
+  background: transparent;
+}
+
+.btn-glass:hover {
+  background: #1e3a8a;
+}
+
+/* ===== HOME PAGE ===== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 0 50px 0;
+}
+
+.hero-text {
+  width: 600px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  margin-bottom: 20px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.hero h1 {
+  font-size: 56px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  color: #60a5fa;
+  margin: 8px 0 18px 0;
+}
+
+.hero p {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+.photo-box {
+  width: 340px;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 70px;
+  color: #60a5fa;
+  overflow: hidden;
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-label {
+  color: gray;
+  margin: 20px 0 12px 0;
+}
+
+.chips span {
+  display: inline-block;
+  padding: 8px 20px;
+  margin-right: 10px;
+  border-radius: 30px;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  padding: 40px 0 70px 0;
+}
+
+.stat {
+  flex: 1;
+  padding: 25px;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 40px;
+  color: #60a5fa;
+}
+
+.stat p {
+  color: gray;
+}
+
+/* ===== PAGE HEADINGS ===== */
+.page-title {
+  padding: 60px 0 30px 0;
+}
+
+.page-title h1 {
+  font-size: 44px;
+}
+
+.page-title p {
+  color: gray;
+  margin-top: 10px;
+  width: 650px;
+}
+
+/* ===== ABOUT PAGE ===== */
+.about {
+  display: flex;
+  gap: 40px;
+  padding-bottom: 70px;
+}
+
+.about-left {
+  width: 340px;
+}
+
+.about-left .photo-box {
+  margin-bottom: 25px;
+}
+
+.about-right {
+  flex: 1;
+}
+
+.about-right p {
+  color: gray;
+  margin-bottom: 16px;
+}
+
+.facts {
+  padding: 10px 20px;
+}
+
+.facts p {
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #444;
+  margin: 0;
+}
+
+.facts p span {
+  color: gray;
+}
+
+/* Skill bars: the grey bar is the track, the blue box inside is the fill.
+   The width of the blue box is the skill percentage. */
+.skill-title {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0 6px 0;
+}
+
+.skill-title small {
+  color: #60a5fa;
+}
+
+.bar {
+  height: 10px;
+  background: #333;
+  border-radius: 10px;
+}
+
+.bar div {
+  height: 10px;
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+.html-fill {
+  width: 85%;
+}
+
+.css-fill {
+  width: 75%;
+}
+
+.js-fill {
+  width: 30%;
+}
+
+.git-fill {
+  width: 40%;
+}
+
+.vscode-fill {
+  width: 60%;
+}
+
+/* ===== RESUME PAGE ===== */
+.resume-heading {
+  margin: 30px 0 16px 0;
+  font-size: 24px;
+}
+
+.item {
+  padding: 25px;
+  margin-bottom: 18px;
+  border-left: 4px solid #3b82f6;
+}
+
+.item .when {
+  color: #60a5fa;
+  font-size: 14px;
+  margin: 4px 0 10px 0;
+}
+
+.item p,
+.item li {
+  color: gray;
+}
+
+.item ul {
+  margin-left: 20px;
+}
+
+/* ===== SERVICES AND PORTFOLIO CARDS ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-bottom: 70px;
+}
+
+.card {
+  width: 340px;
+  padding: 25px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: gray;
+}
+
+.coming-soon {
+  border-style: dashed;
+}
+
+.project {
+  width: 400px;
+  overflow: hidden;
+}
+
+.screenshot {
+  height: 240px;
+  background: #0f2557;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: gray;
+}
+
+.screenshot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-body {
+  padding: 24px;
+}
+
+.project-body p {
+  color: gray;
+  margin: 10px 0 16px 0;
+}
+
+/* ===== CONTACT PAGE ===== */
+.contact {
+  display: flex;
+  gap: 25px;
+  padding-bottom: 70px;
+}
+
+form {
+  flex: 2;
+  padding: 28px;
+}
+
+.side {
+  flex: 1;
+}
+
+.side .glass {
+  padding: 18px 22px;
+  margin-bottom: 14px;
+}
+
+.side p {
+  color: gray;
+}
+
+.side a {
+  color: #60a5fa;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 14px 0 6px 0;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background: black;
+  color: white;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+textarea {
+  height: 130px;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row div {
+  flex: 1;
+}
+
+form button {
+  margin-top: 20px;
+}
+
+.note {
+  color: gray;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  border-top: 1px solid #333;
+  background: black;
+  margin-top: 30px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 0 25px 0;
+}
+
+.footer-top div {
+  width: 320px;
+}
+
+.footer-top h3 {
+  margin-bottom: 10px;
+}
+
+.footer-top p,
+.footer-top li {
+  color: gray;
+}
+
+.footer-top ul {
+  list-style: none;
+}
+
+.footer-top a:hover {
+  color: #60a5fa;
+}
+
+.copy {
+  text-align: center;
+  color: gray;
+  padding: 18px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+}

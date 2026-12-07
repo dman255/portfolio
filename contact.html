@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | David Agba</title>
+  <!-- This links the page to the CSS file that styles it -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR (same on every page) -->
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">DAVID<span>.DEV</span></a>
+      <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contact.html" class="active">Contact</a></li></ul>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-title">
+      <h1>Let's work together</h1>
+      <p>Got a website you need built, or just an idea you want to talk through? Tell me about it below and I'll get back to you as soon as I can.</p>
+    </div>
+
+    <div class="contact">
+      <!-- action="mailto:..." makes the form open the visitor's email app with the answers inside -->
+      <form class="glass" action="mailto:dman87911@gmail.com" method="post" enctype="text/plain">
+        <div class="row">
+          <div><label>Your name</label><input type="text" name="Name" required></div>
+          <div><label>Email address</label><input type="email" name="Email" required></div>
+        </div>
+
+        <label>Service needed</label>
+        <select name="Service">
+          <option>Website clone</option>
+          <option>Landing page</option>
+          <option>Personal portfolio site</option>
+          <option>Something else</option>
+        </select>
+
+        <div class="row">
+          <div>
+            <label>Budget range</label>
+            <select name="Budget">
+              <option>Not sure yet</option>
+              <option>Under 20,000 naira</option>
+              <option>20,000 to 50,000 naira</option>
+              <option>50,000 to 100,000 naira</option>
+              <option>Over 100,000 naira</option>
+            </select>
+          </div>
+          <div>
+            <label>Timeline</label>
+            <select name="Timeline">
+              <option>Flexible</option>
+              <option>Within 1 week</option>
+              <option>1 to 2 weeks</option>
+              <option>About a month</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Project details</label>
+        <textarea name="Details" placeholder="What do you want built? Share any links or examples you like." required></textarea>
+
+        <button class="btn btn-blue" type="submit">Send inquiry</button>
+       
+      </form>
+
+      <div class="side">
+        <div class="glass"><h3>Email</h3><a href="mailto:dman87911@gmail.com">dman87911@gmail.com</a></div>
+        <div class="glass"><h3>WhatsApp</h3><a href="https://wa.me/2347057664005">0705 766 4005</a></div>
+        <div class="glass"><h3>Location</h3><p>Port Harcourt, Rivers State, Nigeria</p></div>
+       
+        <div class="glass"><h3>GitHub</h3><a href="https://github.com/dman255">GitHub</a></div>
+        <div class="glass"><h3>Availability</h3><p>Open to freelance projects. I usually reply within a day.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER (same on every page) -->
+  <footer>
+    <div class="container footer-top">
+      <div>
+        <h3>DAVID<span style="color:#3b82f6">.DEV</span></h3>
+        <p>Oghenefegor David Agba. A web developer in training building one page at a time from Port Harcourt.</p>
+      </div>
+      <div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:dman87911@gmail.com">dman87911@gmail.com</a></li>
+          <li><a href="https://wa.me/2347057664005">WhatsApp: 0705 766 4005</a></li>
+          <li>Port Harcourt, Rivers State, Nigeria</li>
+          <!-- Put your GitHub link inside the quotes below -->
+          <li><a href="https://github.com/dman255">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 David Agba. Built by hand while learning.</p>
+  </footer>
+
+</body>
+</html>
